@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>વેલકમ મિલન</title>
+<meta name="theme-color" content="#0b3f91">
+<style>
+:root{--blue:#0b3f91;--red:#b51217;--gold:#f4b400;--paper:#fffdf8}
+*{box-sizing:border-box} body{margin:0;font-family:"Noto Sans Gujarati","Shruti","Nirmala UI",sans-serif;background:#071d46;color:#17213a;overflow:hidden}
+.deck{height:100dvh;position:relative;background:radial-gradient(circle at 50% 20%,#fff 0,#fffdf8 46%,#eaf3ff 100%)}
+.slide{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 22px 92px;text-align:center;opacity:0;transform:translateX(35px);pointer-events:none;transition:.45s ease}
+.slide.active{opacity:1;transform:none;pointer-events:auto}
+.orn{position:absolute;inset:12px;border:3px double var(--blue);border-radius:20px;pointer-events:none}
+.kicker{color:var(--blue);font-weight:800;letter-spacing:.04em}
+h1{font-size:clamp(38px,11vw,72px);color:var(--red);margin:10px 0}
+h2{font-size:clamp(25px,7vw,46px);color:var(--blue);margin:8px 0 18px}
+.q{font-size:clamp(22px,6vw,38px);font-weight:750;line-height:1.55;max-width:900px}
+.quote{font-size:clamp(27px,8vw,52px);font-weight:850;line-height:1.5;color:var(--red);max-width:900px}
+.om{font-size:64px;color:#e59600}.details{font-size:clamp(19px,5vw,30px);line-height:1.8;font-weight:700}
+.counter{position:absolute;top:28px;right:28px;color:var(--blue);font-weight:800}
+.controls{position:fixed;left:0;right:0;bottom:18px;display:flex;justify-content:center;gap:12px;z-index:5}
+button,a.btn{border:0;border-radius:999px;padding:13px 20px;font:700 16px inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.primary{background:var(--blue);color:#fff}.secondary{background:#fff;color:var(--blue);border:2px solid var(--blue)}
+.calendarBox{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:20px}
+.small{font-size:15px;opacity:.78;max-width:680px;line-height:1.5}
+.progress{position:fixed;left:18px;right:18px;bottom:0;height:5px;background:#d9e6f7;z-index:6}.bar{height:100%;background:var(--red);width:0;transition:.35s}
+.spark{font-size:36px;margin:8px}
+@media (min-width:800px){.slide{padding-left:10vw;padding-right:10vw}}
+</style>
+</head>
+<body>
+<main class="deck" id="deck">
+<div class="orn"></div>
+<section class="slide active"><div class="om">ૐ</div><div class="kicker">સ્વાધ્યાય</div><h1>વેલકમ મિલન</h1><div class="spark">✦</div><div class="details">તારીખ : 08/07/2026 (બુધવાર)<br>સમય : રાત્રે 08:30 વાગ્યે<br>સ્થળ : કોમન પ્લોટ, વાઈટ હાઉસ</div></section>
+<section class="slide"><div class="quote">“જેના જીવનમાં જિજ્ઞાસા છે એ જ સાચો યુવાન છે.”</div><p class="small">ચાલો, કેટલીક રસપ્રદ જિજ્ઞાસાઓ સાથે વિચારયાત્રા શરૂ કરીએ…</p></section>
+<section class="slide"><h2>જિજ્ઞાસા ૧</h2><div class="q">પાણીમાં કોઈપણ વસ્તુ ઊંચકતા તે હલકી કેમ લાગે છે?</div></section>
+<section class="slide"><h2>જિજ્ઞાસા ૨</h2><div class="q">મનુષ્યની આંખોની પાંપણ સતત ઝબકે છે તેનું શું કારણ છે?</div></section>
+<section class="slide"><h2>જિજ્ઞાસા ૩</h2><div class="q">શ્રીમદ ભગવદ ગીતા માં કુલ કેટલા અધ્યાય છે? તેના નામ જણાવો?</div></section>
+<section class="slide"><h2>જિજ્ઞાસા ૪</h2><div class="q">રામાયણ માં કુલ કેટલા કાંડ છે? તેમના નામ જણાવો?</div></section>
+<section class="slide"><h2>જિજ્ઞાસા ૫</h2><div class="q">મચ્છર ભગાડવા માટે ઉપયોગમાં લેવાતી મેટ માં કયો પદાર્થ હોય છે? આ પદાર્થ ની ગંધથી શું મનુષ્ય ને નુકસાન થાય છે?</div></section>
+<section class="slide"><h2>જિજ્ઞાસા ૬</h2><div class="q">પાણીનું રાસાયણિક સૂત્ર કયું છે? તેની વિશેષતા શું છે?</div></section>
+<section class="slide"><h2>જિજ્ઞાસા ૭</h2><div class="q">શંખ, ખાલી ગ્લાસ જેવા પાત્રને કાનની પાસે રાખવામાં આવે છે ત્યારે સમુદ્રના મોજાઓ જેવો અવાજ કેમ સંભળાય છે?</div></section>
+<section class="slide"><div class="quote">જવાબ જાણવા માટે મળીએ<br>વેલકમ મિલનમાં.</div><div class="details" style="margin-top:18px">08/07/2026 • રાત્રે 08:30<br>કોમન પ્લોટ, વાઈટ હાઉસ</div><div class="calendarBox"><a class="btn primary" id="gcal" target="_blank" rel="noopener">Google Calendar માં ઉમેરો</a><button class="secondary" id="ics">Phone Calendar માં ઉમેરો</button></div><p class="small">તમારી પસંદગી મુજબ calendar ખુલશે. Event save કરવાની અંતિમ મંજૂરી તમે આપશો.</p></section>
+<div class="counter" id="counter"></div>
+</main>
+<div class="controls"><button class="secondary" id="prev">પાછળ</button><button class="primary" id="next">આગળ</button></div>
+<div class="progress"><div class="bar" id="bar"></div></div>
+<script>
+const slides=[...document.querySelectorAll('.slide')]; let i=0;
+const counter=document.getElementById('counter'),bar=document.getElementById('bar'),next=document.getElementById('next'),prev=document.getElementById('prev');
+function show(n){i=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,k)=>s.classList.toggle('active',k===i));counter.textContent=(i+1)+' / '+slides.length;bar.style.width=((i+1)/slides.length*100)+'%';prev.style.visibility=i===0?'hidden':'visible';next.style.visibility=i===slides.length-1?'hidden':'visible'}
+next.onclick=()=>show(i+1);prev.onclick=()=>show(i-1);
+let x0=null;addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});addEventListener('touchend',e=>{if(x0===null)return;let d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(i+(d<0?1:-1));x0=null},{passive:true});
+addEventListener('keydown',e=>{if(['ArrowRight',' ','Enter'].includes(e.key))show(i+1);if(e.key==='ArrowLeft')show(i-1)});
+show(0);
+const title='વેલકમ મિલન', locationText='કોમન પ્લોટ, વાઈટ હાઉસ', details='જવાબ જાણવા માટે મળીએ વેલકમ મિલનમાં.';
+const start='20260708T150000Z', end='20260708T163000Z'; // 20:30–22:00 IST
+document.getElementById('gcal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(title)+'&dates='+start+'/'+end+'&details='+encodeURIComponent(details)+'&location='+encodeURIComponent(locationText);
+document.getElementById('ics').onclick=()=>{
+const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Welcome Milan//GU//EN','CALSCALE:GREGORIAN','BEGIN:VEVENT','UID:welcome-milan-20260708@invite','DTSTAMP:20260701T000000Z','DTSTART:'+start,'DTEND:'+end,'SUMMARY:'+title,'LOCATION:'+locationText,'DESCRIPTION:'+details,'BEGIN:VALARM','TRIGGER:-PT1H','ACTION:DISPLAY','DESCRIPTION:વેલકમ મિલન એક કલાકમાં શરૂ થશે','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+const b=new Blob([ics],{type:'text/calendar;charset=utf-8'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download='welcome-milan.ics';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)
+};
+</script>
+</body></html>
